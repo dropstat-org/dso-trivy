@@ -21,9 +21,6 @@
 #    documentan y agregan aca cuando se detectan, para trazabilidad.
 
 
-# svgo (fix 2.8.3/3.3.4/4.0.2) - removeScripts plugin leaves executable scripts intact [no ejecutado en browser, solo build-time]
-GHSA-2p49-hgcm-8545
-
 # @grpc/grpc-js (fix 1.9.16) - server crash via malformed request
 CVE-2026-48068
 CVE-2026-48069
